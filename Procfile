@@ -1,1 +1,1 @@
-worker: python 4_نشر_تلقائي.py
+worker: python نشر_تلقائي_4.py
