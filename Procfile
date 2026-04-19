@@ -1,0 +1,1 @@
+worker: python 4_نشر_تلقائي.py
